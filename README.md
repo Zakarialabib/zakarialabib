@@ -46,6 +46,18 @@ From the public LinkedIn record. No private repository links.
 | **Ecommerce Manager — WWW.CHIKOU.MA** | Sep 2017–Mar 2019 | Built the store from scratch; digital marketing, analytics, product photography, customer experience. |
 | **Co-Founder — Labifon** | Jan 2011–Apr 2016 | Family import business; resilience, supplier negotiation, cash-flow scars. |
 
+
+## Role fit for ATS and recruiters
+
+Full Stack Developer · PHP Developer · Laravel Developer. Commercial PHP and
+Laravel experience across ERP, CRM, inventory and ecommerce systems; Livewire,
+Alpine.js and Tailwind on the front end; MySQL/PostgreSQL schema and query work;
+RESTful API design and third-party integrations; Git-based code review, testing
+and CI/CD. AI-assisted development is part of daily work: a customized opencode
+environment with agents, skills and guardrails. Clean, secure, maintainable code
+with measurable business outcomes. Available for full-time remote roles in
+Australia, ASEAN, the Middle East and the UK/EU.
+
 ## Open-source flagships
 
 | Project | Signal | What it is |
