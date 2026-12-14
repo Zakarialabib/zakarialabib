@@ -4,7 +4,7 @@
 
 # Zakaria Labib
 
-**Full-stack product builder — Laravel ERP/CRM, local-first Rust**
+**Full Stack Developer — PHP/Laravel**
 
 Casablanca, Morocco · remote (UTC+1) · English, French, Arabic
 
