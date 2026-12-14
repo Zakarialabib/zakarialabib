@@ -6,7 +6,7 @@
 
 **Full Stack Developer — PHP/Laravel**
 
-Casablanca, Morocco · remote (UTC+1) · English, French, Arabic
+Jakarta, Indonesia · remote (UTC+7) · Australia / ASEAN / Middle East · English, French, Arabic
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-labib/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCAk0KyStgSvyUj-WeQSJDgQ)
