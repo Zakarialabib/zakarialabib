@@ -65,12 +65,29 @@ Australia, ASEAN, the Middle East and the UK/EU.
 | [myStockMaster](https://github.com/Zakarialabib/myStockMaster) | **444★ · 169 forks · MIT** | Multi-warehouse inventory, POS, multi-currency, roles and reports. Laravel TALL Stack. |
 | [Laravel-Ecommerce](https://github.com/Zakarialabib/Laravel-Ecommerce) | 51★ · 25 forks | Livewire/TALL storefront and CMS. |
 | [smeMaster](https://github.com/Zakarialabib/smeMaster) | 10★ | Local-first desktop workspace for email, CRM, campaigns, calendar and automation (Tauri + React + Rust). |
-| [masterBuilder](https://github.com/Zakarialabib/masterBuilder) | public · Apache-2.0 | Tauri v2 + Rust + React 19 modular app-builder core; 73 manifests, dynamic DB/CRUD, block editor. |
+| [masterBuilder](https://github.com/Zakarialabib/masterBuilder) | public · Apache-2.0 | Tauri v2 + Rust + React 19 modular app-builder core; 62 manifests, dynamic DB/CRUD, block editor. |
 | [laravel-wms](https://github.com/Zakarialabib/laravel-wms) | 11★ | Warehouse and delivery management (archived — history). |
 
 Specialty: **CRM/ERP domain modelling and reusable components** — stock ledgers,
 permissions, import/export pipelines, Livewire tables and audit trails. These are
 the pieces I extract into packages next.
+
+## Modern frontend evidence
+
+| Project | Stack | Status |
+| :--- | :--- | :--- |
+| [masterBuilder](https://github.com/Zakarialabib/masterBuilder) | React 19 + Vite + Tauri/Rust | public, active |
+| [smeMaster](https://github.com/Zakarialabib/smeMaster) | React 19 + Tauri/Rust | public, active |
+| [local-agentic-proxy](https://github.com/Zakarialabib/local-agentic-proxy) | React 19 + FastAPI backend | public, active |
+| [Tauri-PDF-Editor](https://github.com/Zakarialabib/Tauri-PDF-Editor) | React 18 + Tauri | public |
+| [MyStockMaster-ReactNative-App](https://github.com/Zakarialabib/MyStockMaster-ReactNative-App) | React Native 0.71 | public, mobile |
+| [7asanat](https://github.com/Zakarialabib/7asanat) | SvelteKit + Svelte 3 + Chrome extension | public |
+| [tauri-svelte-template](https://github.com/Zakarialabib/tauri-svelte-template) | Svelte 3 + Tauri starter | public |
+
+React: **4 public web/desktop apps + 1 React Native app**. Svelte: **1 public app
++ 1 starter template** (the thinnest part of the profile). These are working or
+prototype projects; not all are production-hardened. The Laravel and Rust counts
+below are the stronger evidence base.
 
 ## AI/agent tooling
 
