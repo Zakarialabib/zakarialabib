@@ -7,7 +7,9 @@ fake stars, no claims without evidence.
 ## 1. GitHub surface (do first)
 
 - **Pinned repos, in order:** `myStockMaster`, `Laravel-Ecommerce`, `smeMaster`,
-  `tv-rs`, `cctv-rs`, `mediamaster-rs`. Profile README leads with Laravel/PHP.
+  `tv-rs`, `cctv-rs`, `mediamaster-rs`, then `masterBuilder`,
+  `local-agentic-proxy`, `local-rag-proxy`. Profile README leads with Laravel/PHP;
+  the last three are the newer desktop/agent projects.
 - **README structure for every flagship:** one-line promise, screenshot/GIF,
   60-second install, problem → design → evidence → API, license, contribution,
   link back to the profile and the other projects.
@@ -15,6 +17,9 @@ fake stars, no claims without evidence.
   `myStockMaster`, `Laravel-Ecommerce`, `smeMaster`, `tv-rs`, `cctv-rs`,
   `mediamaster-rs`. `laravel-wms` and `rustools-mcp` are archived, so they cannot
   be edited — leave them as history.
+- **New public repos:** `masterBuilder` (public, Apache-2.0, default branch `dev`)
+  and `local-agentic-proxy` / `local-rag-proxy` (default branch `main`). They are
+  local/early-stage, not production services; label them that way in pins/READMEs.
 - **Releases:** tag a stable release with notes and a demo image; hiring teams
   read releases before code.
 - **Discussions/issues:** answer every issue with a deterministic reproduction;

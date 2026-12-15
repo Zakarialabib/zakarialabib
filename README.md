@@ -65,11 +65,23 @@ Australia, ASEAN, the Middle East and the UK/EU.
 | [myStockMaster](https://github.com/Zakarialabib/myStockMaster) | **444★ · 169 forks · MIT** | Multi-warehouse inventory, POS, multi-currency, roles and reports. Laravel TALL Stack. |
 | [Laravel-Ecommerce](https://github.com/Zakarialabib/Laravel-Ecommerce) | 51★ · 25 forks | Livewire/TALL storefront and CMS. |
 | [smeMaster](https://github.com/Zakarialabib/smeMaster) | 10★ | Local-first desktop workspace for email, CRM, campaigns, calendar and automation (Tauri + React + Rust). |
+| [masterBuilder](https://github.com/Zakarialabib/masterBuilder) | public · Apache-2.0 | Tauri v2 + Rust + React 19 modular app-builder core; 73 manifests, dynamic DB/CRUD, block editor. |
 | [laravel-wms](https://github.com/Zakarialabib/laravel-wms) | 11★ | Warehouse and delivery management (archived — history). |
 
 Specialty: **CRM/ERP domain modelling and reusable components** — stock ledgers,
 permissions, import/export pipelines, Livewire tables and audit trails. These are
 the pieces I extract into packages next.
+
+## AI/agent tooling
+
+| Project | Signal | What it is |
+| :--- | :--- | :--- |
+| [local-agentic-proxy](https://github.com/Zakarialabib/local-agentic-proxy) | active | FastAPI + React control-space proxy for local LLMs: chat, RAG, tool registry, MCP/A2A, observability, and advanced agentic features. |
+| [local-rag-proxy](https://github.com/Zakarialabib/local-rag-proxy) | active | OpenAI-compatible local LLM proxy with two-stage retrieval, agent sessions, ACE context, and Phase 6 hardware tuning. |
+
+These are local/early-stage projects, not production services. They show how I
+connect model backends, retrieval, tools, and observability — and where I stop
+and verify before calling something production-ready.
 
 ## Rust — growing side track
 
